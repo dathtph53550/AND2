@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ThiThu1</string>
+    <color name="colorSelectedTab">#FF0000</color> <!-- Màu đỏ cho tab đã chọn -->
+    <color name="colorUnselectedTab">#000000</color> <!-- Màu đen cho tab chưa chọn -->
+</resources>

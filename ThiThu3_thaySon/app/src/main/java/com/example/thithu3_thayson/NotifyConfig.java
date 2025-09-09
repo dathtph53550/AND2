@@ -1,0 +1,41 @@
+package com.example.thithu3_thayson;
+
+import android.app.Application;
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
+import android.media.AudioAttributes;
+import android.media.RingtoneManager;
+import android.net.Uri;
+import android.os.Build;
+
+public class NotifyConfig extends Application {
+    public static final String CHANEL_ID = "ABC1234";
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        config();
+    }
+
+    public void config(){
+        if(Build.VERSION.SDK_INT >= Build.VERSION_CODES.O){
+            CharSequence name = "ten_channel";
+            String mo_ta = "Mo ta";
+            int do_uu_tien = NotificationManager.IMPORTANCE_DEFAULT;
+
+            Uri uri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_RINGTONE);
+            AudioAttributes audioAttributes = new AudioAttributes.Builder()
+                    .setUsage(AudioAttributes.USAGE_NOTIFICATION)
+                    .build();
+
+            // đăng ký notify
+            NotificationChannel channel = new NotificationChannel(CHANEL_ID, name, do_uu_tien);
+
+            channel.setDescription(mo_ta);
+
+            channel.setSound(uri, audioAttributes);
+            NotificationManager notificationManager = getSystemService(NotificationManager.class);
+            notificationManager.createNotificationChannel(channel);
+        }
+    }
+}

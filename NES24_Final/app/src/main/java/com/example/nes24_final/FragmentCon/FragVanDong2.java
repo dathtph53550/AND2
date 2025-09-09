@@ -1,0 +1,99 @@
+package com.example.nes24_final.FragmentCon;
+
+import android.content.Context;
+import android.hardware.Sensor;
+import android.hardware.SensorEvent;
+import android.hardware.SensorEventListener;
+import android.hardware.SensorManager;
+import android.os.Bundle;
+import android.util.Log;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+
+import com.example.nes24_final.R;
+
+public class FragVanDong2 extends Fragment implements SensorEventListener {
+
+    private SensorManager sensorManager;
+    private TextView tvStepCount;
+    private EditText etStepGoal;
+    private Button btnSetGoal;
+    private int stepGoal = 0;
+    private int currentSteps = 0;
+    private int initialSteps = 0;
+
+    @Nullable
+    @Override
+    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
+        View view = inflater.inflate(R.layout.fragment_vandong2, container, false);
+
+        tvStepCount = view.findViewById(R.id.tvStepCount);
+        etStepGoal = view.findViewById(R.id.etStepGoal);
+        btnSetGoal = view.findViewById(R.id.btnSetGoal);
+
+        sensorManager = (SensorManager) getActivity().getSystemService(Context.SENSOR_SERVICE);
+        Sensor stepSensor = sensorManager.getDefaultSensor(Sensor.TYPE_STEP_COUNTER);
+
+        if (stepSensor != null) {
+            sensorManager.registerListener(this, stepSensor, SensorManager.SENSOR_DELAY_UI);
+        } else {
+            Toast.makeText(getActivity(), "Cảm biến bước chân không khả dụng!", Toast.LENGTH_SHORT).show();
+        }
+
+        btnSetGoal.setOnClickListener(v -> {
+            String goalText = etStepGoal.getText().toString();
+            if (!goalText.isEmpty()) {
+                stepGoal = Integer.parseInt(goalText);
+                Toast.makeText(getActivity(), "Mục tiêu đã đặt: " + stepGoal, Toast.LENGTH_SHORT).show();
+            }
+        });
+
+        return view;
+    }
+
+    @Override
+    public void onSensorChanged(SensorEvent event) {
+        if (event.sensor.getType() == Sensor.TYPE_STEP_COUNTER) {
+            if (initialSteps == 0) {
+                initialSteps = (int) event.values[0];  // Gán giá trị ban đầu khi cảm biến được khởi tạo
+            }
+            currentSteps = (int) event.values[0] - initialSteps;  // Tính số bước từ giá trị ban đầu
+            tvStepCount.setText("Đếm bước chân: " + currentSteps);
+            Log.d("zzzzzz", "onSensorChanged: " + currentSteps);
+
+            if (stepGoal > 0 && currentSteps >= stepGoal) {
+                Toast.makeText(getActivity(), "Đã đạt mục tiêu!", Toast.LENGTH_SHORT).show();
+                // Có thể thêm logic để dừng đếm hoặc thông báo người dùng bằng cách khác.
+            }
+        }
+    }
+
+    @Override
+    public void onAccuracyChanged(Sensor sensor, int accuracy) {
+
+    }
+
+    @Override
+    public void onPause() {
+        super.onPause();
+        sensorManager.unregisterListener(this);
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+        Sensor stepSensor = sensorManager.getDefaultSensor(Sensor.TYPE_STEP_COUNTER);
+        if (stepSensor != null) {
+            sensorManager.registerListener(this, stepSensor, SensorManager.SENSOR_DELAY_UI);
+        }
+    }
+}

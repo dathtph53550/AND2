@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:padding="15dp"
+    android:layout_marginTop="20dp"
+    android:background="@drawable/khung_recycer1"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="10dp"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:textColor="@color/black"
+            android:textSize="25dp"
+            android:layout_marginRight="25dp"
+            android:text="28/02/1999"/>
+
+
+        <ImageView
+            android:id="@+id/imgUpdate"
+            android:layout_width="40dp"
+            android:layout_marginLeft="20dp"
+            android:src="@drawable/pencill"
+            android:layout_height="30dp"/>
+
+        <ImageView
+            android:id="@+id/imgDelete"
+            android:layout_width="40dp"
+            android:src="@drawable/remove"
+            android:layout_marginLeft="10dp"
+            android:layout_height="30dp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/chkStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Hoc Java "
+            android:textSize="23dp"
+            android:layout_weight="0"
+            android:textColor="@color/black"
+            android:layout_marginLeft="15dp"
+            android:fontFamily="serif"
+            android:textStyle="italic"/>
+    </LinearLayout>
+
+
+
+</LinearLayout>

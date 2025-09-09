@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/edt_up_masach"
+        android:layout_width="275dp"
+        android:layout_height="wrap_content"
+        android:hint="Mã sách" />
+
+    <EditText
+        android:id="@+id/edt_up_tensach"
+        android:layout_width="275dp"
+        android:layout_height="wrap_content"
+        android:hint="Tên sách" />
+
+    <EditText
+        android:id="@+id/edt_up_giathue"
+        android:layout_width="275dp"
+        android:layout_height="wrap_content"
+        android:hint="Tiền thuê" />
+
+    <Spinner
+        android:id="@+id/spn_up_theloai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp" />
+
+    <Button
+        android:id="@+id/btn_up_sach"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lưu" />
+
+
+</LinearLayout>

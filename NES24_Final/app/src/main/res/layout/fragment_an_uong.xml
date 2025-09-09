@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="15dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kết Quả BMI : "
+            android:textSize="25dp"
+            android:layout_weight="1"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/tvBMI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="so bmi"
+            android:textSize="40dp"
+            android:gravity="end"
+            android:layout_weight="1"
+            android:textStyle="bold"
+            android:textColor="#F44336"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lời Khuyên"
+        android:textSize="40dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnLoiKhuyen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Xem lời Khuyên"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/khung_button"
+        android:padding="10dp"
+        android:textColor="@color/white"/>
+
+
+
+
+
+
+
+</LinearLayout>

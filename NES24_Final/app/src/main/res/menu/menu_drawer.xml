@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/mnu_trangChu"
+        android:icon="@drawable/home"
+        android:title="Trang Chủ"/>
+    <item android:id="@+id/mnu_thongTinCaNhan"
+        android:title="Thông Tin Cá Nhân"
+        android:icon="@drawable/thongtin"
+        />
+    <item android:id="@+id/mnu_vanDong"
+        android:icon="@drawable/run"
+        android:title="Vận Động"/>
+
+    <item android:id="@+id/mnu_congViec"
+        android:icon="@drawable/working"
+        android:title="Thêm Công Việc"/>
+
+    <item android:id="@+id/mnu_vietBietOn"
+        android:icon="@drawable/writing"
+        android:title="Viết Biết Ơn"/>
+
+    <item android:id="@+id/mnu_giacNgu"
+        android:icon="@drawable/sleeping"
+        android:title="Giấc Ngủ"/>
+
+    <item android:id="@+id/mnu_AnUong"
+        android:icon="@drawable/iftar"
+        android:title="Ăn Uống"/>
+
+    <item android:id="@+id/mnu_thienYoga"
+        android:icon="@drawable/meditation"
+        android:title="Thiền và Yoga"/>
+
+    <item android:id="@+id/mnu_tuVanTamLy"
+        android:icon="@drawable/center"
+        android:title="Tư Vấn Tâm Lý"/>
+
+    <group android:checkableBehavior="single">
+        <item android:title="Khác">
+            <menu>
+                <item
+                    android:id="@+id/mnu_doiMatKhau"
+                    android:icon="@drawable/lock"
+                    android:title="Đổi Mật Khẩu"/>
+                <item
+                    android:id="@+id/mnu_dangXuat"
+                    android:icon="@drawable/logout"
+                    android:title="Đăng Xuất"/>
+            </menu>
+        </item>
+    </group>
+
+
+</menu>

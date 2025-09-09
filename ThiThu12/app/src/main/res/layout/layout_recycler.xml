@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_marginTop="20dp"
+    android:padding="10dp"
+    android:background="@drawable/khung_recycler"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="16dp"
+            android:layout_weight="1"
+            android:text="Ca Thi :"/>
+
+        <TextView
+            android:id="@+id/tvCaThi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="19dp"
+            android:layout_marginRight="10dp"
+            android:textColor="#F4511E"
+            android:textStyle="bold"
+            android:text="1"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="16dp"
+            android:layout_weight="0.9"
+            android:text="Phòng Thi :"/>
+
+        <TextView
+            android:id="@+id/tvPhongThi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textStyle="bold"
+            android:textSize="19dp"
+            android:textColor="#1E88E5"
+            android:text="L405"/>
+
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvTenMon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_margin="5dp"
+        android:gravity="center"
+        android:text="Android Networking"/>
+
+    <TextView
+        android:id="@+id/tvNgayThi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="11/07/1999"
+        android:padding="10dp"
+        android:gravity="end"
+        android:textColor="#5E35B1"
+        android:textStyle="bold"
+        android:layout_marginRight="20dp"
+        android:textSize="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnUpdate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="20dp"
+            android:text="Update"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Delete"/>
+
+    </LinearLayout>
+
+</LinearLayout>

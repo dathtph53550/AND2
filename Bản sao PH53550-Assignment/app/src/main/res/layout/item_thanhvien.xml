@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:orientation="horizontal"
+        android:layout_margin="10dp"
+        android:padding="10dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txt_matv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mã thành viên : "
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/txt_tentv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tên thành viên : "
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txt_namsinhtv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Năm sinh : "
+                android:textSize="18sp" />
+
+
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btn_deletetv"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:background="@color/white"
+            android:src="@drawable/baseline_delete_24" />
+    </LinearLayout>
+</LinearLayout>

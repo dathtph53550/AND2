@@ -1,0 +1,48 @@
+SELECT * FROM  tb_cat;
+SELECT tb_product.*,tb_cat.name as cat_name FROM tb_product,tb_cat WHERE tb_product.id_cat = tb_cat.id;
+
+INSERT INTO tb_cat
+    (name)
+VALUES
+    ('LapTop'),
+    ('IPHONE'),
+    ('Car');
+    
+INSERT INTO tb_product
+    (name,price,id_cat)
+VALUES
+    ('Macbook', 33000000,4),
+    ('IPHONE 15 PRO', 8000000,5),
+    ('Mercedes', 500000000,6);
+
+
+-- UPDATE
+UPDATE tb_cat
+SET name = 'Điều Hoà'
+WHERE id = 2;
+
+-- DELETE
+DELETE FROM tb_cat
+WHERE id = 3;
+
+
+-- Cau 2
+SELECT * FROM tb_product
+WHERE id_cat IN (
+    SELECT id
+    FROM tb_cat
+    WHERE name = 'Tivi'
+);
+
+-- Cau 3
+SELECT name, COUNT(id) AS 'The Loai'
+FROM tb_product
+GROUP BY name;
+
+-- Cau 4
+SELECT * 
+FROM tb_product
+WHERE name LIKE 'IPHONE%'; 
+
+
+

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mnu_thongtin"
+        android:icon="@mipmap/ic_launcher"
+        android:title="Thong Tin"/>
+
+    <item
+        android:id="@+id/mnu_danhsach"
+        android:icon="@mipmap/ic_launcher_round"
+        android:title="Danh Sach"/>
+</menu>

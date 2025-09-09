@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "396171997722",
+    "project_id": "nes-24",
+    "storage_bucket": "nes-24.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396171997722:android:41e99d23efdead3313d7a3",
+        "android_client_info": {
+          "package_name": "com.example.test4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdxCL2XkiXaUqiosDQ6FJqXzpEmkuTsyY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

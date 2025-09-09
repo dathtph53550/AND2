@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/edt_mathanhvien"
+        android:layout_width="279dp"
+        android:layout_height="wrap_content"
+        android:hint="Mời nhập vào mã thành viên "
+
+        />
+
+    <EditText
+        android:id="@+id/edt_tenthanhvien"
+        android:layout_width="279dp"
+        android:layout_height="wrap_content"
+        android:hint="Mời nhập vào mã thành viên "
+        android:layout_marginTop="10dp"
+        />
+
+    <EditText
+        android:id="@+id/edt_namsinhthanhvien"
+        android:layout_width="279dp"
+        android:layout_height="wrap_content"
+        android:hint="Mời nhập vào mã thành viên "
+        android:layout_marginTop="10dp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        >
+
+        <Button
+            android:id="@+id/btn_huy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hủy" />
+
+        <Button
+            android:id="@+id/btn_luu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lưu" />
+    </LinearLayout>
+
+</LinearLayout>
